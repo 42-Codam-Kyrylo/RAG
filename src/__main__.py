@@ -1,4 +1,6 @@
-from src.main import main
+def main():
+    print("Hello from project!")
+
 
 if __name__ == "__main__":
     main()
